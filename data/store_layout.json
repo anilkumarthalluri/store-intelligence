@@ -1,0 +1,158 @@
+{
+  "stores": [
+    {
+      "store_id": "ST1008",
+      "store_name": "Brigade_Bangalore",
+      "city": "Bangalore",
+      "cameras": [
+        {
+          "camera_id": "CAM_ENTRY_MAIN",
+          "location": "Main Entrance",
+          "tripwire": {"y": 480, "direction": "inward_top_to_bottom"},
+          "zones": ["FOH", "MAKEUP_UNIT", "CASH_COUNTER"]
+        },
+        {
+          "camera_id": "CAM_NORTH_WALL",
+          "location": "North Wall Brands",
+          "tripwire": {"y": 200, "direction": "inward_top_to_bottom"},
+          "zones": ["EB_KOREAN", "THE_FACE_SHOP", "GOOD_VIBES", "DERMDOC", "MINIMALIST", "AQUALOGICA", "LAKME_SKIN", "ACCESSORIES"]
+        },
+        {
+          "camera_id": "CAM_SOUTH_WALL",
+          "location": "South Wall Brands",
+          "tripwire": {"y": 200, "direction": "inward_top_to_bottom"},
+          "zones": ["MAYBELLINE", "FACES_CANADA", "LAKME_MAKEUP", "COLORBAR_SUGAR", "SWISS_BEAUTY", "RENEE_NY_BAE", "ALPS_GOODNESS", "STREAX"]
+        },
+        {
+          "camera_id": "CAM_BILLING",
+          "location": "Cash Counter & Billing",
+          "tripwire": {"y": 300, "direction": "inward_top_to_bottom"},
+          "zones": ["CASH_COUNTER", "PMU", "BILLING_QUEUE"]
+        }
+      ],
+      "zones": {
+        "FOH": {
+          "display_name": "Floor of House (Centre)",
+          "polygon": [[200, 120], [750, 120], [750, 420], [200, 420]],
+          "type": "floor"
+        },
+        "MAKEUP_UNIT": {
+          "display_name": "Makeup Unit",
+          "polygon": [[400, 200], [600, 200], [600, 380], [400, 380]],
+          "type": "service"
+        },
+        "EB_KOREAN": {
+          "display_name": "EB Korean",
+          "polygon": [[50, 20], [160, 20], [160, 80], [50, 80]],
+          "type": "brand_shelf"
+        },
+        "THE_FACE_SHOP": {
+          "display_name": "The Face Shop",
+          "polygon": [[170, 20], [280, 20], [280, 80], [170, 80]],
+          "type": "brand_shelf"
+        },
+        "GOOD_VIBES": {
+          "display_name": "Good Vibes",
+          "polygon": [[290, 20], [390, 20], [390, 80], [290, 80]],
+          "type": "brand_shelf"
+        },
+        "DERMDOC": {
+          "display_name": "DermDoc",
+          "polygon": [[400, 20], [490, 20], [490, 80], [400, 80]],
+          "type": "brand_shelf"
+        },
+        "MINIMALIST": {
+          "display_name": "Minimalist",
+          "polygon": [[500, 20], [590, 20], [590, 80], [500, 80]],
+          "type": "brand_shelf"
+        },
+        "AQUALOGICA": {
+          "display_name": "Aqualogica",
+          "polygon": [[600, 20], [690, 20], [690, 80], [600, 80]],
+          "type": "brand_shelf"
+        },
+        "LAKME_SKIN": {
+          "display_name": "Lakme Skin",
+          "polygon": [[700, 20], [790, 20], [790, 80], [700, 80]],
+          "type": "brand_shelf"
+        },
+        "ACCESSORIES": {
+          "display_name": "Accessories",
+          "polygon": [[800, 20], [900, 20], [900, 80], [800, 80]],
+          "type": "brand_shelf"
+        },
+        "FRAGRANCE": {
+          "display_name": "Fragrance",
+          "polygon": [[220, 170], [290, 170], [290, 350], [220, 350]],
+          "type": "brand_shelf"
+        },
+        "NAIL_UNIT": {
+          "display_name": "Nail Unit",
+          "polygon": [[295, 170], [360, 170], [360, 350], [295, 350]],
+          "type": "service"
+        },
+        "MAYBELLINE": {
+          "display_name": "Maybelline",
+          "polygon": [[50, 430], [170, 430], [170, 490], [50, 490]],
+          "type": "brand_shelf"
+        },
+        "FACES_CANADA": {
+          "display_name": "Faces Canada",
+          "polygon": [[180, 430], [300, 430], [300, 490], [180, 490]],
+          "type": "brand_shelf"
+        },
+        "LAKME_MAKEUP": {
+          "display_name": "Lakme Makeup",
+          "polygon": [[310, 430], [410, 430], [410, 490], [310, 490]],
+          "type": "brand_shelf"
+        },
+        "COLORBAR_SUGAR": {
+          "display_name": "Colorbar + Sugar",
+          "polygon": [[420, 430], [530, 430], [530, 490], [420, 490]],
+          "type": "brand_shelf"
+        },
+        "SWISS_BEAUTY": {
+          "display_name": "Swiss Beauty",
+          "polygon": [[540, 430], [630, 430], [630, 490], [540, 490]],
+          "type": "brand_shelf"
+        },
+        "RENEE_NY_BAE": {
+          "display_name": "Renee / NY Bae",
+          "polygon": [[640, 430], [730, 430], [730, 490], [640, 490]],
+          "type": "brand_shelf"
+        },
+        "ALPS_GOODNESS": {
+          "display_name": "Alps Goodness",
+          "polygon": [[740, 430], [830, 430], [830, 490], [740, 490]],
+          "type": "brand_shelf"
+        },
+        "STREAX": {
+          "display_name": "Streax",
+          "polygon": [[840, 430], [920, 430], [920, 490], [840, 490]],
+          "type": "brand_shelf"
+        },
+        "CASH_COUNTER": {
+          "display_name": "Cash Counter",
+          "polygon": [[790, 170], [900, 170], [900, 340], [790, 340]],
+          "type": "billing"
+        },
+        "BILLING_QUEUE": {
+          "display_name": "Billing Queue",
+          "polygon": [[700, 170], [800, 170], [800, 400], [700, 400]],
+          "type": "billing"
+        },
+        "PMU": {
+          "display_name": "PMU (Permanent Makeup)",
+          "polygon": [[860, 350], [930, 350], [930, 450], [860, 450]],
+          "type": "service"
+        }
+      },
+      "staff_uniform": {
+        "description": "Black uniform with Purplle branding",
+        "hsv_ranges": [
+          {"hue_low": 0, "hue_high": 20, "sat_low": 0, "sat_high": 50, "val_low": 0, "val_high": 60}
+        ]
+      }
+    }
+  ]
+}

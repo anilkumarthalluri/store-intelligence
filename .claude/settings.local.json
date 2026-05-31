@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show *)",
+      "Bash(pip install *)",
+      "Bash(python -m uvicorn app.main:app --host 0.0.0.0 --port 8000)",
+      "Bash(timeout 5)",
+      "Bash(curl -s http://localhost:8000/)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(curl -s http://localhost:8000/stores/ST1008/metrics)",
+      "Bash(python -m json.tool)",
+      "Bash(curl -s http://localhost:8000/stores/ST1008/funnel)",
+      "Bash(curl -s http://localhost:8000/stores/ST1008/anomalies)"
+    ]
+  }
+}
